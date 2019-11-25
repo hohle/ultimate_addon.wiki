@@ -51,7 +51,7 @@ PacPanic.bin=50
 [SkipFrames]
 ```
 
-```
+```ini
 [Global]
 AudioSample=150
 Language=0
